@@ -21,6 +21,9 @@ DESTINO = RAIZ / "assets" / "galeria"
 LOGO = RAIZ / "SOCIAL STIGMA - LOGO.jpeg"
 EXT = {".jpg", ".jpeg", ".png", ".webp"}
 
+# fotos da pasta Fotos/ que NÃO entram no mural (nome do arquivo sem extensão)
+OCULTAR = {"_MG_7450"}
+
 GRANDE = 1800      # lado maior da foto ampliada
 PEQUENA = 720      # altura da miniatura no carrossel
 
@@ -37,7 +40,8 @@ def salvar(im, caminho, lado, por_altura=False):
 
 def fotos():
     DESTINO.mkdir(parents=True, exist_ok=True)
-    arquivos = [f for f in ORIGEM.iterdir() if f.suffix.lower() in EXT and "(1)" not in f.name]
+    arquivos = [f for f in ORIGEM.iterdir()
+                if f.suffix.lower() in EXT and "(1)" not in f.name and f.stem not in OCULTAR]
     # mais recentes primeiro
     arquivos.sort(key=lambda f: (f.stat().st_mtime, f.name), reverse=True)
     lista = []

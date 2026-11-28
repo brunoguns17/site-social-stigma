@@ -1,12 +1,6 @@
 /* Gerado por gerar-galeria.py — não edite à mão */
 const GALERIA = [
  {
-  "src": "assets/galeria/mg_7450.jpg",
-  "mini": "assets/galeria/mg_7450-p.jpg",
-  "w": 1080,
-  "h": 720
- },
- {
   "src": "assets/galeria/mg_7449.jpg",
   "mini": "assets/galeria/mg_7449-p.jpg",
   "w": 1080,
