@@ -1,0 +1,5 @@
+# Originais em alta (pesados). O site usa as versões leves em assets/galeria/
+Fotos/
+.DS_Store
+Thumbs.db
+__pycache__/
