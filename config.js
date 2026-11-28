@@ -61,9 +61,9 @@ const BANDA = {
 
   // Integrantes (instagram = só o @, sem o símbolo)
   integrantes: [
-    { nome: "Gabriel Fariaz", funcao: "Voz", instagram: "fariaz.g" },
-    { nome: "Carlos Alberto", funcao: "Guitarra", instagram: "carlos_alberto0220" },
     { nome: "Bruno Gustavo", funcao: "Baixo", instagram: "brunoguns17" },
     { nome: "Dárcio Matheus", funcao: "Bateria", instagram: "darciomatheus" },
+    { nome: "Gabriel Fariaz", funcao: "Voz", instagram: "fariaz.g" },
+    { nome: "Carlos Alberto", funcao: "Guitarra", instagram: "carlos_alberto0220" },
   ],
 };
