@@ -193,13 +193,16 @@
   // Menu no celular
   const menuBtn = $(".menu-btn");
   const menu = $(".menu");
-  menuBtn.addEventListener("click", () => {
-    const aberto = menu.classList.toggle("aberto");
+  const abreMenu = aberto => {
+    menu.classList.toggle("aberto", aberto);
     menuBtn.setAttribute("aria-expanded", aberto);
-    menuBtn.textContent = aberto ? "Fechar" : "Menu";
+    menuBtn.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+  };
+  menuBtn.addEventListener("click", () => abreMenu(!menu.classList.contains("aberto")));
+  $$("a", menu).forEach(a => a.addEventListener("click", () => abreMenu(false)));
+  // fecha ao tocar fora do topo ou apertar Esc
+  document.addEventListener("click", e => { if (!e.target.closest(".topo")) abreMenu(false); });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && menu.classList.contains("aberto")) { abreMenu(false); menuBtn.focus(); }
   });
-  $$("a", menu).forEach(a => a.addEventListener("click", () => {
-    menu.classList.remove("aberto");
-    menuBtn.textContent = "Menu";
-  }));
 }

@@ -9,6 +9,11 @@ Site da Social Stigma, banda de nu metal de Jaguaruana (CE). Shows de tributo ao
 - `galeria.js`: lista de fotos do mural (gerada automaticamente)
 - `assets/`: logo, fotos do topo, galeria e capas dos reels
 
+## Buscadores e IAs
+
+- `robots.txt` e `sitemap.xml`: liberam o site para o Google, o Bing e os robôs de IA
+- `llms.txt`: resumo da banda em texto para assistentes de IA. **Ao mudar integrantes, palcos ou formatos no `config.js`, atualize também este arquivo** e os dados estruturados (`application/ld+json`) no `index.html`.
+
 ## Adicionar fotos
 
 1. Coloque as fotos originais na pasta `Fotos/` (ela não vai para o GitHub, é pesada)
